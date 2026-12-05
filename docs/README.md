@@ -16,7 +16,7 @@ My research interests are **large-scale climate dynamics**, **Earth system model
 For inquiries or collaborations, please contact me at jhoh0926@gmail.com.
 
 {:.note}
-<img src="./../assets/img/ucla-logo.svg" width="300"/>
+<img src="./../assets/img/ucla-aos-lockup.png" width="300"/>
 
 ---
 <br>
