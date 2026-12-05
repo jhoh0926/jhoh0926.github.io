@@ -1,6 +1,6 @@
 ---
 layout : grid
-title: Ji-Hoon Oh's webpage
+title: Ji-Hoon Oh (오지훈)
 description: >
 hide_description: true
 sitemap: false
