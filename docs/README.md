@@ -16,7 +16,10 @@ My research interests are **large-scale climate dynamics**, **Earth system model
 For inquiries or collaborations, please contact me at jhoh0926@gmail.com.
 
 {:.note}
-<img src="./../assets/img/ucla-aos-lockup.png" width="300"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./../assets/img/ucla-aos-lockup.png">
+  <img src="./../assets/img/ucla-aos-lockup-black.png" width="300" alt="UCLA Atmospheric and Oceanic Sciences"/>
+</picture>
 
 ---
 <br>
