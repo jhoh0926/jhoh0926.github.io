@@ -21,7 +21,7 @@ Q. Ren, S.-P. Xie, A. Hu, __<U>J.-H. Oh</U>__,  Z.-H. Fu, Y. Li, F. Wang
 4.  AI emulator highlights underestimated risk of AMOC collapse in current climate models (in revision)<br>
 Y. Shin, N. Boers, Y. Huang,  B. Emirzade, J. Ko, J. Kim, __<U>J.-H. Oh</U>__, T. Iwakiri, J.-S. Kug
 
-3.  Atlantic Meridional Overturning Circulation slowdown amplifies decadal variability along the Kuroshio-Oyashio and Gulf Stream extensions (in revision)<br>
+3.  Atlantic Meridional Overturning Circulation slowdown amplifies decadal variability along the Kuroshio-Oyashio and Gulf Stream extensions (under review)<br>
 <span style="color: DodgerBlue">__<U>J.-H. Oh</U>__</span>, S.-P. Xie, J.-S. Kug, J.-H. Park, Y. Yamagami, A. Miyamoto, G.-I. Kim, B. Wu
 
 2.  Centennial southward migration of tropical rain belt in a post-zero emissions world (in revision)<br>
